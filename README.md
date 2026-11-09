@@ -2,7 +2,7 @@
 ### Dataset Audit Manifests & Benchmark Evaluation Resource for the Kaggle Multi-Region Bone Fracture Dataset
 
 [![License: CC BY 4.0](https://img.shields.io/badge/Data%20License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
-
+[![DOI](https://zenodo.org/badge/1451141998.svg)](https://doi.org/10.5281/zenodo.24078681)
 ---
 
 ## 1. Executive Summary & Study Overview
@@ -76,17 +76,6 @@ kaggle-dataset-leak-free/
 3. **`reproduction_guide.md`**: Step-by-step guide to download the original Kaggle dataset, index radiographs using the manifests, and replicate benchmark analyses.
 
 ---
-
-## 4. Citation & License
-
-### Citation
-```bibtex
-@article{shikhrakar2026bfmrx,
-  title={BFMRX Benchmark Audit: Image-Level Audit of Cross-Partition Overlap in a Kaggle Bone-Fracture Dataset},
-  author={Shikhrakar, Arshi},
-  year={2026}
-}
-```
 
 ### License
 All manifests, benchmark outputs, and documentation in this repository are licensed under the Creative Commons Attribution 4.0 International ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
