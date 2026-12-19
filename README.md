@@ -4,6 +4,10 @@ Split, folds, image links, saved predictions and code for an audit of the Kaggle
 
 **Authors:** Arshi Sheikh, Shailendra Singh
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25409257.svg)](https://doi.org/10.5281/zenodo.25409257)
+
+Version 2.0: doi:10.5281/zenodo.25409257. All versions: doi:10.5281/zenodo.24078681.
+
 **Use version 2.0, not 1.0.** The split in version 1.0 still had altered copies between its parts. See `CHANGES_SINCE_V1.md`.
 
 ## Start here
@@ -66,7 +70,7 @@ The split solver has a time limit of 120 seconds, so a slower computer may retur
 ## Citation
 Please cite the dataset and the article.
 
-Dataset (this version): Sheikh A, Singh S. BFMRX Benchmark Audit: Dataset Audit Manifests and Benchmark Evaluation Resource for the Kaggle Multi-Region Bone Fracture Dataset. Version 2.0. Zenodo; 2026. Use the DOI shown on the Zenodo page of version 2.0.
+Dataset (this version): Sheikh A, Singh S. BFMRX Benchmark Audit: Dataset Audit Manifests and Benchmark Evaluation Resource for the Kaggle Multi-Region Bone Fracture Dataset. Version 2.0. Zenodo; 2026. doi:10.5281/zenodo.25409257.
 
 Article: Sheikh A, Singh S. Kaggle Bone Fracture Radiograph Benchmark: Extensive Data Leakage and Family-Disjoint Partitioning. Manuscript under review, 2026.
 
@@ -76,7 +80,8 @@ Article: Sheikh A, Singh S. Kaggle Bone Fracture Radiograph Benchmark: Extensive
   author    = {Sheikh, Arshi and Singh, Shailendra},
   year      = {2026},
   version   = {2.0},
-  publisher = {Zenodo}
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25409257}
 }
 
 @unpublished{sheikh2026bfmrx,
