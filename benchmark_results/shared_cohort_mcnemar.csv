@@ -1,2 +1,0 @@
-cohort_name,sample_size,num_fractured,num_normal,stage2_acc_pct,stage2_auc_pct,stage4_acc_pct,stage4_auc_pct,both_correct_a,stage2_only_correct_b,stage4_only_correct_c,both_incorrect_d,mcnemar_chi2_corrected,p_value
-426 Mutually Shared Test Radiographs,426,195,231,100.0,100.0,59.15,62.0,252,174,0,0,172.0057,2.6984e-39

@@ -1,0 +1,7 @@
+evaluation,scored,images,accuracy,balanced_accuracy,sensitivity,specificity,auroc,auroc_pooled
+cv,all,10581,72.61,72.25,55.04,89.46,80.01,81.34
+cv,without duplicate-link families,10382,73.29,72.81,56.24,89.37,80.23,81.65
+cv,without all new-link families,10339,73.36,72.91,56.18,89.64,80.38,81.8
+new,all,2115,71.81,71.36,49.0,93.72,74.82,74.82
+new,without duplicate-link families,2058,71.03,71.18,49.0,93.37,74.33,74.33
+new,without all new-link families,2048,70.89,71.06,48.8,93.33,74.3,74.3

@@ -1,32 +1,14 @@
-Creative Commons Attribution 4.0 International Public License (CC BY 4.0)
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+Copyright (c) 2026 Arshi Sheikh, Shailendra Singh
 
-Copyright (c) 2026 Arshi Shikhrakar
+You may share and adapt this material for any purpose, including commercial use, if you give appropriate credit,
+link to the license, and state any changes.
+Full text: https://creativecommons.org/licenses/by/4.0/legalcode
 
-You are free to:
-  Share — copy and redistribute the material in any medium or format
-  Adapt — remix, transform, and build upon the material for any purpose, 
-          even commercially.
-
-Under the following terms:
-  Attribution — You must give appropriate credit, provide a link to the license,
-  and indicate if changes were made. You may do so in any reasonable manner, 
-  but not in any way that suggests the licensor endorses you or your use.
-
-No additional restrictions — You may not apply legal terms or technological 
-measures that legally restrict others from doing anything the license permits.
-
-For the full legal text of the CC BY 4.0 License, please visit:
-https://creativecommons.org/licenses/by/4.0/legalcode
-
-================================================================================
-THIRD-PARTY DATASET ATTRIBUTION & SOURCE NOTICE
-================================================================================
-The manifests, split definitions, and evaluation tables in this repository represent 
-derived research metadata auditing the publicly available Kaggle Multi-Region Bone 
-Fracture Dataset (Bone_Fracture_Binary_Classification). 
-
-The underlying original radiographic images are distributed on Kaggle under the 
-Open Data Commons Attribution License (ODC-By v1.0). In accordance with ODC-By v1.0 
-attribution terms, this derived metadata repository provides original cryptographic 
-digests, visual-family component assignments, and benchmark annotations under 
-CC BY 4.0 with attribution to the primary dataset curators.
+SOURCE IMAGES
+This package contains no images. It describes the images of:
+  Rodrigo M. Bone Fracture Multi-Region X-ray Data. Kaggle, 2024.
+  https://www.kaggle.com/datasets/bmadushanirodrigo/fracture-multi-region-x-ray-data
+On 17 December 2026 the license field of that page named the Open Data Commons Public Domain Dedication and License (PDDL) 1.0,
+and the description on the same page named the Open Data Commons Attribution License (ODC-By) 1.0.
+Please credit the dataset author when you use the images.

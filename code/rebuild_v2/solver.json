@@ -1,0 +1,14 @@
+{
+ "solver": "HiGHS via scipy.optimize.milp",
+ "objective": "L1 deviation of family counts per size stratum and class",
+ "split": [
+  6.910310934694218,
+  "Optimization terminated successfully. (HiGHS Status 7: Optimal)"
+ ],
+ "folds": [
+  9.996786693129213,
+  "Time limit reached. (HiGHS Status 13: Time limit reached)"
+ ],
+ "time_limit_s": 120,
+ "families": 565
+}

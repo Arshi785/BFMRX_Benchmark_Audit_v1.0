@@ -1,0 +1,241 @@
+pair_id,image_id_a,image_id_b,stratum,direct_link,same_family,dhash_distance,reader_1,reader_2,reader_3,majority,unanimous
+PAIR_0001,3478,3737,S3_d8x8_1_3_low_corr,False,False,5,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0002,8497,8494,S5_d8x8_6_10_same_stem,True,True,9,Near-duplicate of the same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0003,5485,1170,S3_d8x8_1_3_low_corr,False,False,7,Uncertain,Distinct radiograph,Same radiograph,unresolved,False
+PAIR_0004,8067,8066,S1_exact_byte_diff_name,True,True,0,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0005,9164,9163,S2_d8x8_0_high_corr,True,True,0,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0006,6308,5897,S5_d8x8_6_10_diff_stem,False,False,10,Near-duplicate of the same radiograph,Distinct radiograph,Distinct radiograph,distinct,False
+PAIR_0007,9177,9175,S4_d8x8_4_5_high_corr,True,True,5,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0008,5320,5278,S3_d8x8_1_3_high_corr,True,True,1,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0009,2084,2083,S1_exact_byte_diff_name,True,True,0,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0010,4458,5769,S7_distant_random_control,False,False,21,Near-duplicate of the same radiograph,Distinct radiograph,Distinct radiograph,distinct,False
+PAIR_0011,9134,9183,S2_d8x8_0_high_corr,True,True,1,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0012,3684,4608,S7_distant_random_control,False,False,15,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0013,8532,431,S4_d8x8_4_5_low_corr,False,False,5,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0014,9144,9126,S3_d8x8_1_3_high_corr,True,True,3,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0015,8175,8141,S3_d8x8_1_3_high_corr,True,True,3,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0016,5440,5474,S3_d8x8_1_3_high_corr,True,True,2,Same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0017,5775,5802,S6_same_numeric_stem_d_gt_5,True,True,15,Same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0018,8801,8620,S5_d8x8_6_10_diff_stem,False,False,12,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0019,9079,9095,S5_d8x8_6_10_same_stem,True,True,7,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0020,5446,8422,S4_d8x8_4_5_low_corr,False,False,5,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0021,3282,8649,S4_d8x8_4_5_low_corr,False,False,4,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0022,9183,9122,S2_d8x8_0_high_corr,True,True,1,Near-duplicate of the same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0023,3201,3273,S6_same_numeric_stem_d_gt_5,True,True,13,Same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0024,9077,8996,S5_d8x8_6_10_diff_stem,False,False,8,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0025,6454,6512,S5_d8x8_6_10_diff_stem,False,False,10,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0026,7890,8501,S2_d8x8_0_low_corr,False,False,0,Near-duplicate of the same radiograph,Distinct radiograph,Distinct radiograph,distinct,False
+PAIR_0027,5242,6553,S7_distant_random_control,False,False,15,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0028,7443,6459,S2_d8x8_0_high_corr,True,True,0,Same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0029,8990,8991,S3_d8x8_1_3_high_corr,True,True,2,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0030,4615,9562,S7_distant_random_control,False,False,19,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0031,7242,5000,S4_d8x8_4_5_low_corr,False,False,5,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0032,7609,7658,S6_same_numeric_stem_d_gt_5,True,True,11,Same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0033,8168,8118,S3_d8x8_1_3_low_corr,False,False,3,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0034,753,752,S1_exact_byte_diff_name,True,True,0,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0035,5432,5827,S4_d8x8_4_5_low_corr,False,False,7,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0036,9041,9105,S3_d8x8_1_3_high_corr,True,True,2,Same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0037,8450,8422,S4_d8x8_4_5_high_corr,True,True,4,Same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0038,6652,8678,S5_d8x8_6_10_diff_stem,False,False,6,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0039,4781,3672,S3_d8x8_1_3_low_corr,False,False,7,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0040,9115,9112,S3_d8x8_1_3_low_corr,True,True,3,Same radiograph,Near-duplicate of the same radiograph,Near-duplicate of the same radiograph,copy,True
+PAIR_0041,6185,7419,S4_d8x8_4_5_high_corr,True,True,5,Same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0042,8111,8104,S2_d8x8_0_high_corr,True,True,1,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0043,6751,6761,S4_d8x8_4_5_high_corr,True,True,7,Same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0044,81,45,S6_same_numeric_stem_d_gt_5,True,True,17,Same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0045,8747,3523,S3_d8x8_1_3_low_corr,False,False,3,Same radiograph,Distinct radiograph,Distinct radiograph,distinct,False
+PAIR_0046,6065,6018,S6_same_numeric_stem_d_gt_5,True,True,6,Same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0047,3475,8658,S3_d8x8_1_3_low_corr,False,False,5,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0048,9187,9167,S5_d8x8_6_10_same_stem,True,True,10,Same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0049,8163,7560,S7_distant_random_control,False,False,16,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0050,2118,8852,S7_distant_random_control,False,False,11,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0051,8115,5650,S4_d8x8_4_5_low_corr,False,False,5,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0052,9125,7493,S5_d8x8_6_10_diff_stem,False,False,11,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0053,9173,9112,S5_d8x8_6_10_same_stem,True,True,7,Same radiograph,Near-duplicate of the same radiograph,Uncertain,copy,False
+PAIR_0054,8502,8422,S3_d8x8_1_3_low_corr,False,False,5,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0055,5301,5312,S1_exact_byte_diff_name,True,True,0,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0056,3454,3453,S1_exact_byte_diff_name,True,True,0,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0057,9160,9118,S2_d8x8_0_high_corr,True,True,1,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0058,8693,8446,S4_d8x8_4_5_high_corr,False,False,6,Near-duplicate of the same radiograph,Distinct radiograph,Distinct radiograph,distinct,False
+PAIR_0059,8381,8346,S5_d8x8_6_10_diff_stem,False,False,8,Same radiograph,Distinct radiograph,Distinct radiograph,distinct,False
+PAIR_0060,8182,8185,S1_exact_byte_diff_name,True,True,0,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0061,9568,8147,S7_distant_random_control,False,False,27,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0062,7948,4560,S4_d8x8_4_5_low_corr,False,False,4,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0063,10132,2488,S7_distant_random_control,False,False,19,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0064,4317,9515,S7_distant_random_control,False,False,20,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0065,9045,9064,S5_d8x8_6_10_same_stem,True,True,10,Same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0066,6263,1821,S7_distant_random_control,False,False,19,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0067,6780,7762,S4_d8x8_4_5_high_corr,False,False,5,Same radiograph,Distinct radiograph,Distinct radiograph,distinct,False
+PAIR_0068,3017,3117,S2_d8x8_0_high_corr,True,True,1,Same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0069,500,526,S6_same_numeric_stem_d_gt_5,True,True,25,Same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0070,6575,7458,S4_d8x8_4_5_low_corr,False,False,5,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0071,6133,8905,S5_d8x8_6_10_diff_stem,False,False,10,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0072,9167,9119,S4_d8x8_4_5_high_corr,True,True,4,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0073,5685,5592,S3_d8x8_1_3_high_corr,True,True,3,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0074,460,224,S1_exact_pixel_diff_md5,True,True,0,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0075,9144,9170,S2_d8x8_0_high_corr,True,True,1,Same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0076,8439,8446,S4_d8x8_4_5_high_corr,True,True,5,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0077,6873,6881,S6_same_numeric_stem_d_gt_5,True,True,19,Same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0078,9114,9125,S4_d8x8_4_5_high_corr,True,True,4,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0079,9015,9091,S2_d8x8_0_high_corr,True,True,5,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0080,8705,7289,S4_d8x8_4_5_low_corr,False,False,5,Near-duplicate of the same radiograph,Distinct radiograph,Distinct radiograph,distinct,False
+PAIR_0081,172,6826,S7_distant_random_control,False,False,20,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0082,8539,8520,S2_d8x8_0_high_corr,True,True,0,Same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0083,600,601,S1_exact_byte_diff_name,True,True,0,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0084,6099,6091,S6_same_numeric_stem_d_gt_5,True,True,7,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0085,2882,2270,S7_distant_random_control,False,False,12,Near-duplicate of the same radiograph,Distinct radiograph,Distinct radiograph,distinct,False
+PAIR_0086,7659,5188,S3_d8x8_1_3_high_corr,False,False,4,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0087,4461,795,S7_distant_random_control,False,False,20,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0088,6150,6422,S4_d8x8_4_5_low_corr,False,False,4,Same radiograph,Distinct radiograph,Distinct radiograph,distinct,False
+PAIR_0089,8403,5814,S7_distant_random_control,False,False,14,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0090,6337,6347,S4_d8x8_4_5_high_corr,True,True,5,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0091,2440,5710,S7_distant_random_control,False,False,21,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0092,5282,854,S7_distant_random_control,False,False,20,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0093,8546,4576,S2_d8x8_0_low_corr,False,False,0,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0094,4561,4562,S1_exact_pixel_diff_md5,True,True,0,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0095,9019,9049,S3_d8x8_1_3_high_corr,True,True,3,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0096,8366,8385,S3_d8x8_1_3_high_corr,True,True,2,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0097,6237,8781,S3_d8x8_1_3_high_corr,True,True,5,Same radiograph,Near-duplicate of the same radiograph,Near-duplicate of the same radiograph,copy,True
+PAIR_0098,8399,8400,S1_exact_byte_diff_name,True,True,0,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0099,10111,361,S2_d8x8_0_high_corr,True,True,2,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0100,7280,3023,S7_distant_random_control,False,False,13,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0101,3940,3943,S6_same_numeric_stem_d_gt_5,True,True,16,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0102,2741,2747,S6_same_numeric_stem_d_gt_5,True,True,9,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0103,5389,5388,S1_exact_byte_diff_name,True,True,0,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0104,8504,8484,S2_d8x8_0_high_corr,True,True,3,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0105,7682,7666,S5_d8x8_6_10_same_stem,True,True,10,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0106,8065,8041,S6_same_numeric_stem_d_gt_5,True,True,9,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0107,488,273,S1_exact_byte_diff_name,True,True,0,Same radiograph,Distinct radiograph,Same radiograph,copy,False
+PAIR_0108,756,678,S6_same_numeric_stem_d_gt_5,True,True,6,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0109,293,294,S1_exact_pixel_diff_md5,True,True,0,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0110,8531,8462,S3_d8x8_1_3_low_corr,False,False,3,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0111,8804,8801,S2_d8x8_0_high_corr,True,True,0,Same radiograph,Distinct radiograph,Same radiograph,copy,False
+PAIR_0112,9045,9058,S2_d8x8_0_high_corr,True,True,0,Same radiograph,Distinct radiograph,Same radiograph,copy,False
+PAIR_0113,1181,1180,S1_exact_byte_diff_name,True,True,0,Same radiograph,Distinct radiograph,Same radiograph,copy,False
+PAIR_0114,9159,9147,S2_d8x8_0_high_corr,True,True,2,Same radiograph,Distinct radiograph,Same radiograph,copy,False
+PAIR_0115,6691,6676,S6_same_numeric_stem_d_gt_5,True,True,9,Same radiograph,Distinct radiograph,Same radiograph,copy,False
+PAIR_0116,9156,9148,S2_d8x8_0_high_corr,True,True,0,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0117,7130,3031,S4_d8x8_4_5_high_corr,False,False,5,Distinct radiograph,Same radiograph,Distinct radiograph,distinct,False
+PAIR_0118,1096,1095,S6_same_numeric_stem_d_gt_5,True,True,9,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0119,7988,7987,S1_exact_byte_diff_name,True,True,0,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0120,5998,5772,S3_d8x8_1_3_low_corr,False,False,3,Distinct radiograph,Same radiograph,Distinct radiograph,distinct,False
+PAIR_0121,8539,8420,S3_d8x8_1_3_low_corr,False,False,3,Distinct radiograph,Near-duplicate of the same radiograph,Distinct radiograph,distinct,False
+PAIR_0122,8670,5471,S3_d8x8_1_3_low_corr,False,False,4,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0123,7416,8597,S4_d8x8_4_5_high_corr,False,False,4,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0124,8013,8738,S4_d8x8_4_5_high_corr,False,False,5,Same radiograph,Distinct radiograph,Distinct radiograph,distinct,False
+PAIR_0125,4612,6499,S3_d8x8_1_3_low_corr,False,False,3,Distinct radiograph,Near-duplicate of the same radiograph,Distinct radiograph,distinct,False
+PAIR_0126,9105,9021,S5_d8x8_6_10_same_stem,True,True,10,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0127,9118,9167,S2_d8x8_0_high_corr,True,True,0,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0128,4741,4708,S3_d8x8_1_3_high_corr,True,True,3,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0129,9179,9112,S3_d8x8_1_3_high_corr,True,True,3,Same radiograph,Distinct radiograph,Same radiograph,copy,False
+PAIR_0130,6504,4540,S3_d8x8_1_3_low_corr,False,False,2,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0131,7508,205,S7_distant_random_control,False,False,13,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0132,8402,8376,S6_same_numeric_stem_d_gt_5,True,True,10,Same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0133,6496,6504,S6_same_numeric_stem_d_gt_5,True,True,7,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0134,6589,6576,S2_d8x8_0_high_corr,True,True,2,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0135,8721,6663,S3_d8x8_1_3_low_corr,False,False,2,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0136,8096,8087,S2_d8x8_0_high_corr,True,True,1,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0137,3557,1403,S4_d8x8_4_5_low_corr,False,False,4,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0138,7970,7302,S4_d8x8_4_5_low_corr,False,False,5,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0139,9133,9125,S4_d8x8_4_5_high_corr,True,True,4,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0140,7654,7659,S6_same_numeric_stem_d_gt_5,True,True,17,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0141,9082,9075,S5_d8x8_6_10_same_stem,True,True,9,Same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0142,3629,5929,S5_d8x8_6_10_diff_stem,False,False,8,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0143,8643,8542,S4_d8x8_4_5_low_corr,False,False,5,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0144,351,2413,S3_d8x8_1_3_low_corr,False,False,3,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0145,3960,3961,S1_exact_byte_diff_name,True,True,0,Same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0146,9028,9021,S3_d8x8_1_3_high_corr,True,True,1,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0147,5147,5179,S5_d8x8_6_10_same_stem,True,True,7,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0148,9097,9043,S3_d8x8_1_3_high_corr,True,True,6,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0149,2373,334,S3_d8x8_1_3_low_corr,False,False,3,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0150,5020,6422,S7_distant_random_control,False,False,11,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0151,2774,2773,S1_exact_byte_diff_name,True,True,0,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0152,5461,5451,S2_d8x8_0_high_corr,True,True,1,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0153,6231,6308,S3_d8x8_1_3_high_corr,True,True,1,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0154,850,805,S2_d8x8_0_high_corr,True,True,0,Same radiograph,Near-duplicate of the same radiograph,Near-duplicate of the same radiograph,copy,True
+PAIR_0155,9183,9188,S2_d8x8_0_high_corr,True,True,2,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0156,2015,2044,S6_same_numeric_stem_d_gt_5,True,True,13,Near-duplicate of the same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0157,2874,2946,S5_d8x8_6_10_same_stem,True,True,11,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0158,9129,9179,S5_d8x8_6_10_same_stem,True,True,6,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0159,4526,7423,S7_distant_random_control,False,False,23,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0160,8450,8168,S2_d8x8_0_low_corr,False,False,0,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0161,3067,9185,S5_d8x8_6_10_diff_stem,False,False,9,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0162,9007,9043,S2_d8x8_0_high_corr,True,True,1,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0163,9118,9114,S2_d8x8_0_high_corr,True,True,0,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0164,8572,8575,S2_d8x8_0_high_corr,True,True,0,Same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0165,6885,8639,S7_distant_random_control,False,False,14,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0166,2841,2818,S6_same_numeric_stem_d_gt_5,True,True,11,Near-duplicate of the same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0167,9187,9155,S5_d8x8_6_10_same_stem,True,True,11,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0168,6195,6210,S6_same_numeric_stem_d_gt_5,True,True,14,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0169,8065,7478,S5_d8x8_6_10_diff_stem,False,False,8,Same radiograph,Distinct radiograph,Distinct radiograph,distinct,False
+PAIR_0170,8614,3005,S4_d8x8_4_5_high_corr,False,False,5,Near-duplicate of the same radiograph,Distinct radiograph,Distinct radiograph,distinct,False
+PAIR_0171,8004,8007,S1_exact_byte_diff_name,True,True,0,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0172,1141,9188,S5_d8x8_6_10_diff_stem,False,False,8,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0173,2626,2676,S6_same_numeric_stem_d_gt_5,True,True,21,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0174,8908,8541,S4_d8x8_4_5_low_corr,False,False,5,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0175,7110,8528,S2_d8x8_0_low_corr,False,False,2,Near-duplicate of the same radiograph,Distinct radiograph,Distinct radiograph,distinct,False
+PAIR_0176,7701,7773,S5_d8x8_6_10_diff_stem,False,False,11,Same radiograph,Distinct radiograph,Distinct radiograph,distinct,False
+PAIR_0177,424,6466,S4_d8x8_4_5_low_corr,False,False,5,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0178,6441,6431,S5_d8x8_6_10_same_stem,True,True,13,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0179,8952,9170,S5_d8x8_6_10_diff_stem,False,False,17,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0180,8306,8305,S6_same_numeric_stem_d_gt_5,True,True,9,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0181,5988,6006,S3_d8x8_1_3_high_corr,True,True,6,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0182,9041,9034,S5_d8x8_6_10_same_stem,True,True,9,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0183,8531,8431,S4_d8x8_4_5_high_corr,False,False,5,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0184,5865,5914,S6_same_numeric_stem_d_gt_5,False,False,26,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0185,179,3569,S1_exact_byte_diff_name,True,True,0,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0186,7888,8344,S5_d8x8_6_10_diff_stem,False,False,9,Same radiograph,Distinct radiograph,Distinct radiograph,distinct,False
+PAIR_0187,9115,9111,S3_d8x8_1_3_low_corr,True,True,2,Near-duplicate of the same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0188,6428,7492,S2_d8x8_0_high_corr,True,True,1,Same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0189,9015,9037,S5_d8x8_6_10_same_stem,True,True,12,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0190,522,564,S3_d8x8_1_3_high_corr,True,True,2,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0191,5020,4602,S5_d8x8_6_10_diff_stem,False,False,9,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0192,9091,9095,S2_d8x8_0_high_corr,True,True,1,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0193,1742,1741,S1_exact_byte_diff_name,True,True,0,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0194,5380,5996,S7_distant_random_control,False,False,11,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0195,3009,3131,S2_d8x8_0_high_corr,True,True,0,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0196,5177,7262,S7_distant_random_control,False,False,11,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0197,7692,8691,S4_d8x8_4_5_high_corr,False,False,5,Same radiograph,Distinct radiograph,Distinct radiograph,distinct,False
+PAIR_0198,6932,6926,S2_d8x8_0_high_corr,True,True,0,Same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0199,954,953,S1_exact_byte_diff_name,True,True,0,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0200,9154,9177,S2_d8x8_0_high_corr,True,True,2,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0201,6867,6826,S5_d8x8_6_10_same_stem,True,True,7,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0202,638,1088,S1_exact_pixel_diff_md5,True,True,0,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0203,5338,5341,S1_exact_byte_diff_name,True,True,0,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0204,9134,9188,S2_d8x8_0_high_corr,True,True,1,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0205,7595,7596,S1_exact_byte_diff_name,True,True,0,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0206,8662,8653,S6_same_numeric_stem_d_gt_5,True,True,10,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0207,1403,3117,S4_d8x8_4_5_high_corr,False,False,5,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0208,9095,9087,S5_d8x8_6_10_same_stem,True,True,10,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0209,7013,6968,S2_d8x8_0_high_corr,True,True,0,Same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0210,6817,8867,S3_d8x8_1_3_low_corr,False,False,3,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0211,4968,1141,S4_d8x8_4_5_low_corr,False,False,5,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0212,9060,9097,S2_d8x8_0_high_corr,True,True,6,Same radiograph,Distinct radiograph,Same radiograph,copy,False
+PAIR_0213,9097,9007,S3_d8x8_1_3_high_corr,True,True,7,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0214,9173,9114,S3_d8x8_1_3_high_corr,True,True,2,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0215,8804,8783,S6_same_numeric_stem_d_gt_5,True,True,17,Same radiograph,Same radiograph,Near-duplicate of the same radiograph,copy,True
+PAIR_0216,8545,8521,S3_d8x8_1_3_high_corr,True,True,3,Same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0217,6267,6231,S2_d8x8_0_high_corr,True,True,0,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0218,9097,9091,S2_d8x8_0_high_corr,True,True,2,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0219,5025,3837,S4_d8x8_4_5_low_corr,False,False,4,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0220,5478,5444,S2_d8x8_0_high_corr,True,True,1,Same radiograph,Distinct radiograph,Same radiograph,copy,False
+PAIR_0221,8990,8942,S4_d8x8_4_5_high_corr,True,True,5,Distinct radiograph,Near-duplicate of the same radiograph,Near-duplicate of the same radiograph,copy,False
+PAIR_0222,5446,1688,S5_d8x8_6_10_diff_stem,False,False,10,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0223,3647,4633,S3_d8x8_1_3_low_corr,False,False,5,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0224,8358,8405,S4_d8x8_4_5_high_corr,False,False,6,Same radiograph,Uncertain,Distinct radiograph,unresolved,False
+PAIR_0225,5271,5321,S3_d8x8_1_3_high_corr,True,True,3,Same radiograph,Near-duplicate of the same radiograph,Near-duplicate of the same radiograph,copy,True
+PAIR_0226,451,7531,S7_distant_random_control,False,False,24,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0227,8247,2619,S7_distant_random_control,False,False,19,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0228,4253,4314,S6_same_numeric_stem_d_gt_5,True,True,21,Near-duplicate of the same radiograph,Near-duplicate of the same radiograph,Same radiograph,copy,True
+PAIR_0229,1455,9159,S4_d8x8_4_5_low_corr,False,False,4,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0230,4145,4149,S4_d8x8_4_5_low_corr,True,True,5,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0231,8897,8553,S3_d8x8_1_3_low_corr,False,False,3,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0232,9173,9183,S5_d8x8_6_10_same_stem,True,True,8,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0233,2221,2236,S6_same_numeric_stem_d_gt_5,True,True,10,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0234,8991,8995,S3_d8x8_1_3_high_corr,True,True,2,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0235,5085,8691,S3_d8x8_1_3_low_corr,False,False,3,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0236,2282,2253,S6_same_numeric_stem_d_gt_5,False,False,15,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0237,1496,1511,S6_same_numeric_stem_d_gt_5,True,True,13,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0238,3796,3607,S4_d8x8_4_5_low_corr,False,False,4,Distinct radiograph,Distinct radiograph,Distinct radiograph,distinct,True
+PAIR_0239,4621,4622,S1_exact_byte_diff_name,True,True,0,Same radiograph,Same radiograph,Same radiograph,copy,True
+PAIR_0240,3437,3561,S6_same_numeric_stem_d_gt_5,True,True,6,Same radiograph,Same radiograph,Same radiograph,copy,True

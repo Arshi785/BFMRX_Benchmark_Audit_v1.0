@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this release, please cite it as below."
+title: "BFMRX Benchmark Audit: Dataset Audit Manifests and Benchmark Evaluation Resource for the Kaggle Multi-Region Bone Fracture Dataset"
+version: "2.0"
+date-released: 2026-12-19
+license: CC-BY-4.0
+type: dataset
+authors:
+  - family-names: Sheikh
+    given-names: Arshi
+    affiliation: "Department of Computer Science & Engineering, Oriental University, Indore, India"
+  - family-names: Singh
+    given-names: Shailendra
+    affiliation: "Department of Computer Science & Engineering, Oriental University, Indore, India"
+keywords:
+  - data leakage
+  - duplicate images
+  - bone fracture
+  - radiography
+  - dataset audit
+  - benchmark
+preferred-citation:
+  type: article
+  title: "Kaggle Bone Fracture Radiograph Benchmark: Extensive Data Leakage and Family-Disjoint Partitioning"
+  authors:
+    - family-names: Sheikh
+      given-names: Arshi
+    - family-names: Singh
+      given-names: Shailendra
+  year: 2026
+  notes: "Manuscript under review"

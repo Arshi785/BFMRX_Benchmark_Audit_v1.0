@@ -1,0 +1,5 @@
+test,found,recall,ci_low,ci_high,T1_resize_down,T2_aspect_squash_224,T3_jpeg_q40,T4_rotate_arbitrary,T5_mirror_rot90,T6_crop_64pct,T7_contrast_gamma,T8_combined_stress
+screen a to b: candidate,233,97.1,93.8,99.2,100,100,100,97,100,97,100,83
+screen a to b: candidate and link rule,232,96.7,93.3,99.2,100,100,100,97,100,97,100,80
+screen b to a: candidate,234,97.5,94.6,99.6,100,100,100,97,100,97,100,87
+screen b to a: candidate and link rule,233,97.1,93.8,99.2,100,100,100,97,100,97,100,83

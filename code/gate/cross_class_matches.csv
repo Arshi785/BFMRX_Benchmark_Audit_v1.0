@@ -1,0 +1,10 @@
+detector,matches,per_million_pairs,files_involved
+dHash<=5,83802,22866.16,3003
+dHash<=0,168,45.84,127
+NCC64>=0.9,256,69.85,127
+NCC64>=0.95,0,0.0,0
+NCC64>=0.98,0,0.0,0
+NCC64>=0.99,0,0.0,0
+NCC64>=0.995,0,0.0,0
+SIFT+registration,0,0.0,0
+NCC64>=0.98 or SIFT,0,0.0,0

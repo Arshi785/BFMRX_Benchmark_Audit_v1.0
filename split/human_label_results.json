@@ -1,0 +1,427 @@
+{
+ "labels per person": {
+  "1": {
+   "Same radiograph": 145,
+   "Distinct radiograph": 80,
+   "Near-duplicate of the same radiograph": 14,
+   "Uncertain": 1
+  },
+  "2": {
+   "Distinct radiograph": 102,
+   "Same radiograph": 100,
+   "Near-duplicate of the same radiograph": 37,
+   "Uncertain": 1
+  },
+  "3": {
+   "Same radiograph": 136,
+   "Distinct radiograph": 97,
+   "Near-duplicate of the same radiograph": 6,
+   "Uncertain": 1
+  }
+ },
+ "final": {
+  "copy": 142,
+  "distinct": 96,
+  "unresolved": 2
+ },
+ "unanimous pairs": 206,
+ "agreement": {
+  "four labels": {
+   "persons 1 and 2": {
+    "raw": 72.08333333333333,
+    "kappa": 0.5328433223904013
+   },
+   "persons 1 and 3": {
+    "raw": 86.66666666666667,
+    "kappa": 0.7442983186282671
+   },
+   "persons 2 and 3": {
+    "raw": 80.83333333333333,
+    "kappa": 0.6741728890594104
+   },
+   "Fleiss kappa (all three)": 0.6426370918052989,
+   "all three agree (%)": 70.41666666666667
+  },
+  "copy vs distinct": {
+   "persons 1 and 2": {
+    "raw": 86.25,
+    "kappa": 0.7136245299392538
+   },
+   "persons 1 and 3": {
+    "raw": 91.25,
+    "kappa": 0.8151205018157808
+   },
+   "persons 2 and 3": {
+    "raw": 93.33333333333333,
+    "kappa": 0.8640756079430817
+   },
+   "Fleiss kappa (all three)": 0.7973510892378957,
+   "all three agree (%)": 85.83333333333333
+  }
+ },
+ "scores, unresolved left out": {
+  "direct link": {
+   "pairs": 238,
+   "both_copy": 142,
+   "rule_only": 0,
+   "people_only": 0,
+   "both_distinct": 96,
+   "agreement": [
+    100.0,
+    98.41157967741935,
+    99.99999999999999
+   ],
+   "recall": [
+    100.0,
+    97.36600352824046,
+    100.0
+   ],
+   "precision": [
+    100.0,
+    97.36600352824046,
+    100.0
+   ],
+   "specificity": [
+    100.0,
+    96.15244115586972,
+    100.0
+   ]
+  },
+  "same family": {
+   "pairs": 238,
+   "both_copy": 142,
+   "rule_only": 0,
+   "people_only": 0,
+   "both_distinct": 96,
+   "agreement": [
+    100.0,
+    98.41157967741935,
+    99.99999999999999
+   ],
+   "recall": [
+    100.0,
+    97.36600352824046,
+    100.0
+   ],
+   "precision": [
+    100.0,
+    97.36600352824046,
+    100.0
+   ],
+   "specificity": [
+    100.0,
+    96.15244115586972,
+    100.0
+   ]
+  },
+  "dHash <= 5": {
+   "pairs": 238,
+   "both_copy": 91,
+   "rule_only": 49,
+   "people_only": 51,
+   "both_distinct": 47,
+   "agreement": [
+    57.98319327731093,
+    51.63430770920582,
+    64.07846551660064
+   ],
+   "recall": [
+    64.08450704225352,
+    55.91849787552662,
+    71.50854537186507
+   ],
+   "precision": [
+    65.0,
+    56.79446742836806,
+    72.4043465482478
+   ],
+   "specificity": [
+    48.95833333333333,
+    39.19286115749328,
+    58.80396298509275
+   ]
+  }
+ },
+ "scores, unresolved counted against the rule": {
+  "direct link": {
+   "pairs": 240,
+   "both_copy": 142,
+   "rule_only": 0,
+   "people_only": 2,
+   "both_distinct": 96,
+   "agreement": [
+    99.16666666666667,
+    97.01302617499985,
+    99.77117167335979
+   ],
+   "recall": [
+    98.61111111111111,
+    95.0777487017973,
+    99.61828653714606
+   ],
+   "precision": [
+    100.0,
+    97.36600352824046,
+    100.0
+   ],
+   "specificity": [
+    100.0,
+    96.15244115586972,
+    100.0
+   ]
+  },
+  "same family": {
+   "pairs": 240,
+   "both_copy": 142,
+   "rule_only": 0,
+   "people_only": 2,
+   "both_distinct": 96,
+   "agreement": [
+    99.16666666666667,
+    97.01302617499985,
+    99.77117167335979
+   ],
+   "recall": [
+    98.61111111111111,
+    95.0777487017973,
+    99.61828653714606
+   ],
+   "precision": [
+    100.0,
+    97.36600352824046,
+    100.0
+   ],
+   "specificity": [
+    100.0,
+    96.15244115586972,
+    100.0
+   ]
+  },
+  "dHash <= 5": {
+   "pairs": 240,
+   "both_copy": 91,
+   "rule_only": 49,
+   "people_only": 53,
+   "both_distinct": 47,
+   "agreement": [
+    57.49999999999999,
+    51.1759932866702,
+    63.5876979105372
+   ],
+   "recall": [
+    63.19444444444444,
+    55.070020495422824,
+    70.63318906943323
+   ],
+   "precision": [
+    65.0,
+    56.79446742836806,
+    72.4043465482478
+   ],
+   "specificity": [
+    48.95833333333333,
+    39.19286115749328,
+    58.80396298509275
+   ]
+  }
+ },
+ "scores, unanimous pairs only": {
+  "direct link": {
+   "pairs": 206,
+   "both_copy": 131,
+   "rule_only": 0,
+   "people_only": 0,
+   "both_distinct": 75,
+   "agreement": [
+    100.0,
+    98.16935180408316,
+    99.99999999999999
+   ],
+   "recall": [
+    100.0,
+    97.15112924973786,
+    100.00000000000003
+   ],
+   "precision": [
+    100.0,
+    97.15112924973786,
+    100.00000000000003
+   ],
+   "specificity": [
+    100.0,
+    95.12761567859911,
+    100.00000000000003
+   ]
+  },
+  "same family": {
+   "pairs": 206,
+   "both_copy": 131,
+   "rule_only": 0,
+   "people_only": 0,
+   "both_distinct": 75,
+   "agreement": [
+    100.0,
+    98.16935180408316,
+    99.99999999999999
+   ],
+   "recall": [
+    100.0,
+    97.15112924973786,
+    100.00000000000003
+   ],
+   "precision": [
+    100.0,
+    97.15112924973786,
+    100.00000000000003
+   ],
+   "specificity": [
+    100.0,
+    95.12761567859911,
+    100.00000000000003
+   ]
+  },
+  "dHash <= 5": {
+   "pairs": 206,
+   "both_copy": 83,
+   "rule_only": 36,
+   "people_only": 48,
+   "both_distinct": 39,
+   "agreement": [
+    59.22330097087378,
+    52.403334971538676,
+    65.70557458455434
+   ],
+   "recall": [
+    63.358778625954194,
+    54.83679180319078,
+    71.11961677498346
+   ],
+   "precision": [
+    69.74789915966386,
+    60.983861899389204,
+    77.27683642512106
+   ],
+   "specificity": [
+    52.0,
+    40.87421568859737,
+    62.9308889385466
+   ]
+  }
+ },
+ "design-weighted (pairs with reliable weights)": {
+  "pairs": 187,
+  "direct link": {
+   "recall": [
+    100.0,
+    99.99999999999999,
+    100.00000000000001
+   ],
+   "precision": [
+    100.0,
+    99.99999999999999,
+    100.00000000000001
+   ],
+   "specificity": [
+    100.0,
+    99.99999999999999,
+    100.00000000000001
+   ]
+  },
+  "same family": {
+   "recall": [
+    100.0,
+    99.99999999999999,
+    100.00000000000001
+   ],
+   "precision": [
+    100.0,
+    99.99999999999999,
+    100.00000000000001
+   ],
+   "specificity": [
+    100.0,
+    99.99999999999999,
+    100.00000000000001
+   ]
+  },
+  "dHash <= 5": {
+   "recall": [
+    37.92807998354751,
+    21.10947683244507,
+    63.55113507402101
+   ],
+   "precision": [
+    7.844495552719652,
+    4.104125528798143,
+    13.779395971936493
+   ],
+   "specificity": [
+    97.7690707321148,
+    97.17157873590516,
+    98.30538643771631
+   ]
+  }
+ },
+ "by stratum": {
+  "S1_exact_byte_diff_name": {
+   "linked / copy": 21,
+   "not linked / distinct": 0,
+   "not linked / unresolved": 0
+  },
+  "S1_exact_pixel_diff_md5": {
+   "linked / copy": 4,
+   "not linked / distinct": 0,
+   "not linked / unresolved": 0
+  },
+  "S2_d8x8_0_high_corr": {
+   "linked / copy": 36,
+   "not linked / distinct": 0,
+   "not linked / unresolved": 0
+  },
+  "S2_d8x8_0_low_corr": {
+   "linked / copy": 0,
+   "not linked / distinct": 4,
+   "not linked / unresolved": 0
+  },
+  "S3_d8x8_1_3_high_corr": {
+   "linked / copy": 22,
+   "not linked / distinct": 1,
+   "not linked / unresolved": 0
+  },
+  "S3_d8x8_1_3_low_corr": {
+   "linked / copy": 2,
+   "not linked / distinct": 19,
+   "not linked / unresolved": 1
+  },
+  "S4_d8x8_4_5_high_corr": {
+   "linked / copy": 10,
+   "not linked / distinct": 9,
+   "not linked / unresolved": 1
+  },
+  "S4_d8x8_4_5_low_corr": {
+   "linked / copy": 1,
+   "not linked / distinct": 19,
+   "not linked / unresolved": 0
+  },
+  "S5_d8x8_6_10_diff_stem": {
+   "linked / copy": 0,
+   "not linked / distinct": 17,
+   "not linked / unresolved": 0
+  },
+  "S5_d8x8_6_10_same_stem": {
+   "linked / copy": 18,
+   "not linked / distinct": 0,
+   "not linked / unresolved": 0
+  },
+  "S6_same_numeric_stem_d_gt_5": {
+   "linked / copy": 28,
+   "not linked / distinct": 2,
+   "not linked / unresolved": 0
+  },
+  "S7_distant_random_control": {
+   "linked / copy": 0,
+   "not linked / distinct": 25,
+   "not linked / unresolved": 0
+  }
+ }
+}

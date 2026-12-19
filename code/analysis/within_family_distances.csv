@@ -1,0 +1,5 @@
+pairs,n,dHash p5,dHash median,dHash p95,dHash<=5 %,NCC p5,NCC median,NCC p95
+"within family, directly linked",62386,1.0,8.0,17.0,29.79,0.348,0.719,0.967
+"within family, linked only through others",492,2.0,6.0,15.0,43.09,0.438,0.749,0.9
+"different families, same class",3828558,7.0,13.0,23.0,2.4,0.168,0.54,0.757
+"different families, different class",3664892,7.0,14.0,24.0,2.29,0.146,0.488,0.742

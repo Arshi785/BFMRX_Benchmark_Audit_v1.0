@@ -1,0 +1,25 @@
+{
+  "title": "BFMRX Benchmark Audit: Dataset Audit Manifests and Benchmark Evaluation Resource for the Kaggle Multi-Region Bone Fracture Dataset",
+  "upload_type": "dataset",
+  "version": "2.0",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Sheikh, Arshi",
+      "affiliation": "Oriental University, Indore, India"
+    },
+    {
+      "name": "Singh, Shailendra",
+      "affiliation": "Oriental University, Indore, India"
+    }
+  ],
+  "description": "Family-disjoint split, five cross-validation folds, duplicate families, image links, labels of 240 image pairs by three readers, saved predictions, and code for a leakage audit of the Kaggle Multi-Region Bone Fracture Classification Dataset (10,581 radiographs). Version 2.0 replaces version 1.0, whose family-disjoint split still contained altered copies in training for 7 test and 12 validation images. Images and model weights are not included. The split is not patient-independent, because the dataset has no patient identifiers.",
+  "keywords": [
+    "data leakage",
+    "duplicate images",
+    "bone fracture",
+    "radiography",
+    "dataset audit",
+    "benchmark"
+  ]
+}

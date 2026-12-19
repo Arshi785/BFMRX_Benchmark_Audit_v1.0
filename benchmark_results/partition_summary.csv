@@ -1,5 +1,0 @@
-configuration_stage,total_train,total_val,total_test,test_fractured,test_normal,test_visual_families,test_family_leak_count,test_family_leak_pct,test_byte_leak_count,test_byte_leak_pct
-Stage 1: Original Kaggle Split,9246,829,506,238,268,177,500,98.81%,491,97.04%
-Stage 2: Literature Benchmark (70:10:20),7406,1060,2115,1036,1079,259,2015,95.27%,1816,85.86%
-Stage 3: Naive Stem Split (70:10:20),7406,1060,2115,1036,1079,158,0,0.00%,19,0.90%
-Stage 4: Unified Clean HiGHS MILP,7406,1060,2115,1036,1079,84,0,0.00%,0,0.00%

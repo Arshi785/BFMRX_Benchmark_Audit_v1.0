@@ -1,0 +1,6 @@
+rule,links,cross_class_links,families,largest,original_test_direct,original_test_family,original_val_direct,original_val_family,literature_reconstructed_test_direct,literature_reconstructed_test_family,literature_reconstructed_val_direct,literature_reconstructed_val_family,naive_test_direct,naive_test_family,naive_val_direct,naive_val_family,family_disjoint_v1_test_direct,family_disjoint_v1_test_family,family_disjoint_v1_val_direct,family_disjoint_v1_val_family,complete_link_groups
+ncc>=0.98 only,1984,0,2473,51,498,498,728,728,1964,1966,916,917,23,23,29,29,0,0,9,9,
+ncc>=0.98 or sift,62386,0,582,276,499,499,728,728,2043,2043,939,939,28,28,31,31,7,7,12,13,
+ncc>=0.95 or sift,62442,0,581,429,499,499,728,728,2043,2043,939,939,28,28,31,31,7,7,12,13,
+ncc>=0.995 or sift,62386,0,582,276,499,499,728,728,2043,2043,939,939,28,28,31,31,7,7,12,13,
+ncc>=0.98 or sift or filename+partial sift,62693,0,581,276,499,499,728,728,2043,2043,939,939,28,28,31,31,7,7,12,13,584.0
